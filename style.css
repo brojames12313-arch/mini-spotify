@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.player-container {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+.current-song {
+    margin: 15px 0;
+    font-size: 1.2rem;
+    color: #1db954; /* Spotify green */
+}
+
+audio {
+    width: 100%;
+    margin: 15px 0;
+}
+
+.playlist ul {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.playlist li {
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.playlist li:hover {
+    background: #333;
+}
+
+.playlist li.active {
+    color: #1db954;
+    font-weight: bold;
+}

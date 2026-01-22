@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Spotify</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="player-container">
+        <h1>🎵 My Mini Playlist</h1>
+
+        <div class="current-song">
+            <span id="song-title">Select a song</span>
+        </div>
+
+        <!-- Default browser audio controls -->
+        <audio id="audio" controls>
+            Your browser does not support the audio element.
+        </audio>
+
+        <div class="playlist">
+            <h2>Playlist</h2>
+            <ul id="playlist">
+                <!-- Songs will be loaded here -->
+            </ul>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
